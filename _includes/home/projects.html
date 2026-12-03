@@ -3,7 +3,11 @@
 <div class="project-card">
   <div class="media-card-content">
     <div class="pub-media-rotator" data-interval="4000">
+      {% if project.video and project.video != "" %}
+      <video src="{{ project.video }}"{% if project.poster and project.poster != "" %} poster="{{ project.poster | relative_url }}"{% endif %} controls playsinline preload="metadata" aria-label="{{ project.title | escape }} demo video"></video>
+      {% else %}
       <img src="{{ project.image | relative_url }}" alt="{{ project.title | escape }}" loading="lazy">
+      {% endif %}
     </div>
     <div>
       <strong>{{ project.title }}</strong><br>
