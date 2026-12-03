@@ -3,6 +3,7 @@
 {% for script in page.scripts %}
 <script src="{{ script | relative_url }}" defer></script>
 {% endfor %}
+<script src="{{ '/assets/js/click-confetti.js' | relative_url }}" defer></script>
 <script src="{{ '/live2dw/lib/L2Dwidget.min.js' | relative_url }}"></script>
 <script>
   if (typeof L2Dwidget !== "undefined") {

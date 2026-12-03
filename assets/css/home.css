@@ -371,16 +371,42 @@ div.markdown-body a:hover, a:hover {
 .media-card-content > div:last-child { min-width: 0; }
 .pub-media-rotator { position: relative; width: 320px; height: 180px; margin-right: 20px; border-radius: 8px; overflow: hidden; flex: 0 0 auto; }
 .pub-media-rotator img { width: 320px; height: 180px; object-fit: contain; display: block; margin: 0 auto; }
-.paper-authors { font-size: 13px; }
+.paper-authors { font-size: 13px; color: #5f6c7b; }
+.paper-authors strong { color: #ca6f6f; }
 .paper-venue { color: #83a1c7; }
 .experience-description { color: #888; }
 .experience-info { min-width: 0; }
 .experience-logo { flex-shrink: 0; }
 .pub-button.active { background: #fef5f1; border-color: #ca6f6f; color: #b95f3d; }
+.project-links { margin-top: 10px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+a.github-pill-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 14px;
+  border-radius: 9999px;
+  background-color: #24292f;
+  color: #ffffff !important;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.3;
+  text-decoration: none !important;
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+a.github-pill-btn i { font-size: 15px; color: #ffffff; }
+a.github-pill-btn:hover {
+  background-color: #384047;
+  color: #ffffff !important;
+  text-decoration: none !important;
+  transform: translateY(-1px);
+}
 @media (max-width: 768px) {
-  .publication-card > .media-card-content { flex-direction: column; align-items: stretch; }
-  .publication-card .pub-media-rotator { align-self: center; margin: 0 0 15px; width: 100%; max-width: 320px; height: auto; flex: none; }
-  .publication-card .pub-media-rotator img { width: 100%; height: auto; max-height: 180px; }
+  .publication-card > .media-card-content,
+  .project-card > .media-card-content { flex-direction: column; align-items: stretch; }
+  .publication-card .pub-media-rotator,
+  .project-card .pub-media-rotator { align-self: center; margin: 0 0 15px; width: 100%; max-width: 320px; height: auto; flex: none; }
+  .publication-card .pub-media-rotator img,
+  .project-card .pub-media-rotator img { width: 100%; height: auto; max-height: 180px; }
 }
 @media (max-width: 480px) {
   .experience-logo { width: 40px; height: 40px; margin-right: 12px; }

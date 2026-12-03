@@ -2,6 +2,7 @@
 layout: single
 title: Curriculum Vitae
 permalink: /cv/
+published: false
 ---
 ## {{ site.author.name }}
 

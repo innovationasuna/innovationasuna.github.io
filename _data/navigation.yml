@@ -9,9 +9,3 @@ main:
     url: /#projects
   - title: Awards
     url: /#awards
-  - title: Services
-    url: /#services
-  - title: Talks
-    url: /#talks
-  - title: CV
-    url: /cv/

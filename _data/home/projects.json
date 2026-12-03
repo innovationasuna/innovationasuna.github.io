@@ -1,13 +1,13 @@
 [
   {
-    "title": "WowPage",
-    "authors_html": "<a href=\"https://wd7ang.github.io/\"><strong>Weidong Tang</strong></a>, <a href=\"https://selen-suyue.github.io/\"><strong>Yue Su</strong></a>.",
-    "image": "/images/projects/wowpage.png",
-    "summary": "A clean academic homepage template, based on the original design by Yue Su and refined in collaboration with Weidong Tang.",
+    "title": "RoomCanvas",
+    "authors_html": "<strong>Yinuo Ge</strong>, Yankang Liu, Hongyi Wu, Haotian Wu, Tianhao Cai.",
+    "image": "/images/projects/roomcanvas.png",
+    "summary": "An end-to-end Real2Sim pipeline that reconstructs metric-scale 3D rooms from LiDAR scans and 3D objects from photos, enabling interactive, collision-aware scene rearrangement in the browser.",
     "links": [
       {
-        "label": "code",
-        "url": "https://github.com/WD7ang/WowPage"
+        "label": "GitHub",
+        "url": "https://github.com/innovationasuna/RoomCanvas"
       }
     ]
   }

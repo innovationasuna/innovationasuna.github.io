@@ -8,9 +8,8 @@
     <div>
       <strong>{{ project.title }}</strong><br>
       <i class="paper-authors">{{ project.authors_html }}</i><br>
-      {{ project.summary }}<br>
-      <b><i class="paper-venue">Project</i></b>
-      {% include home/links.html links=project.links %}
+      {{ project.summary }}
+      <div class="project-links">{% include home/links.html links=project.links %}</div>
     </div>
   </div>
 </div>

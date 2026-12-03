@@ -1,22 +1,23 @@
 # WowPage v1 · site identity and Jekyll settings. Homepage content: _data/home/.
 locale                   : "en-US"
-title                    : "WowPage"
+title                    : "Yinuo Ge's Homepage"
 title_separator          : "-"
-name                     : "Your Name"
-description              : &description "A clean academic homepage template."
+name                     : "Yinuo Ge"
+description              : &description "Academic homepage of Yinuo Ge."
 url                      : ""
 baseurl                  : ""
 repository               : ""
 
 author:
   avatar           : "profile/kirito.jpg"
-  name             : "Your Name"
+  name             : "Yinuo Ge (葛伊诺)"
   pronouns         :
-  bio              : "Student and researcher."
-  location         : "City, Country"
-  employer         : "Institution or Company"
+  bio              : "Undergraduate student<br>in Artificial Intelligence<br>at South China University<br>of Technology"
+  location         : "Guangzhou, China"
+  employer         :
   uri              :
-  email            : "2474070799@qq.com"
+  email            : "innovation.yinuo@gmail.com"
+  email_alt        : "2474070799@qq.com"
 
   arxiv            :
   googlescholar    :

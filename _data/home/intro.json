@@ -1,9 +1,10 @@
 {
-  "heading": "Hi there",
-  "wave": "/images/ui/wave.gif",
-  "welcome": "Welcome to my Homepage!",
+  "heading": "",
+  "wave": "",
+  "welcome": "",
   "paragraphs": [
-    "Hi! I work on AI, survive on instant noodles, and submit papers 3 minutes before deadlines.",
-    "Feel free to reach out if you are interested in collaboration or potential opportunities."
+    "Hi! I am <strong>Yinuo Ge</strong>, a third-year undergraduate in Artificial Intelligence at the School of Future Technology, <a href=\"https://www.scut.edu.cn/en/\" target=\"_blank\" rel=\"noopener\">South China University of Technology (SCUT)</a>. My research interests lie in <strong>Embodied AI</strong>.",
+    "<strong>Goal:</strong> Self-improving robots across sim &amp; real, surpassing human demos beyond teleoperation.<br><strong>Focus:</strong> Scalable sim data generation for bimanual &amp; humanoid manipulation, and Real2Sim2Real transfer.",
+    "Feel free to contact me if you are interested in research discussions or collaboration."
   ]
 }

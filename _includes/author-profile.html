@@ -37,7 +37,10 @@
         <li><a href="{{ author.uri }}"><i class="fas fa-fw fa-link icon-pad-right" aria-hidden="true"></i>{{ site.data.ui-text[site.locale].website_label | default: "Website" }}</a></li>
       {% endif %}
       {% if author.email %}
-        <li><a href="mailto:{{ author.email }}"><i class="fas fa-fw fa-envelope icon-pad-right" aria-hidden="true"></i>{{ site.data.ui-text[site.locale].email_label | default: "Email" }}</a></li>
+        <li><a href="mailto:{{ author.email }}" title="{{ author.email }}"><i class="fas fa-fw fa-envelope icon-pad-right" aria-hidden="true"></i>{% if author.email_alt %}Email (Gmail){% else %}{{ site.data.ui-text[site.locale].email_label | default: "Email" }}{% endif %}</a></li>
+      {% endif %}
+      {% if author.email_alt %}
+        <li><a href="mailto:{{ author.email_alt }}" title="{{ author.email_alt }}"><i class="fas fa-fw fa-envelope icon-pad-right" aria-hidden="true"></i>Email (QQ)</a></li>
       {% endif %}
       {% if author.WeChat %}
         <li class="author__wechat"><a href="{{ author.WeChat | relative_url }}"><i class="fab fa-fw fa-weixin icon-pad-right" aria-hidden="true"></i>WeChat</a></li>

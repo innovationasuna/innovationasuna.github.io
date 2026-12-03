@@ -1,4 +1,5 @@
 <h2 id="publications">Publications</h2>
+{% if site.data.home.publications.size > 0 %}
 <div class="pub-button-container" aria-label="Publication view">
   <button class="pub-button active" type="button" data-publication-filter="core" aria-pressed="true" aria-controls="core-publications">Core Publications</button>
   <button class="pub-button" type="button" data-publication-filter="list" aria-pressed="false" aria-controls="full-publications">Full Publications List</button>
@@ -35,3 +36,6 @@
     {% endfor %}
   </ul>
 </div>
+{% else %}
+<p><em>Coming soon — works in progress, stay tuned!</em> 🌱</p>
+{% endif %}

@@ -1,23 +1,16 @@
 [
   {
-    "logo": "/images/organizations/haidilao.png",
-    "organization": "Haidilao",
+    "logo": "/images/organizations/cas.png",
+    "organization": "Institute of Computing Technology, Chinese Academy of Sciences (ICT, CAS)",
+    "dates": "2026.10 - Present",
+    "role_html": "Research Intern advised by <a href=\"https://ruibinghou.github.io/\" target=\"_blank\" rel=\"noopener\"><em>Ruibing Hou</em></a>, in collaboration with <em>Zejie Tian</em>",
+    "details": "Research on humanoid loco-manipulation sim infra, scalable data generation, and benchmarking."
+  },
+  {
+    "logo": "/images/organizations/scut.jpg",
+    "organization": "South China University of Technology (SCUT)",
     "dates": "2026.05 - Present",
-    "role_html": "LLM Engineer Intern advised by <a href=\"https://wd7ang.github.io/\"><em>Weidong Tang</em></a>",
-    "details": "Main contribution: teaching hotpot robots to understand human emotions."
-  },
-  {
-    "logo": "/images/organizations/weijia.png",
-    "organization": "Weijia",
-    "dates": "2026.01 - 2026.03",
-    "role_html": "Machine Learning Intern advised by <a href=\"https://selen-suyue.github.io/\"><em>Yue Su</em></a>",
-    "details": "Successfully reduced GPU happiness by 97%."
-  },
-  {
-    "logo": "/images/organizations/mit.png",
-    "organization": "Massachusetts Institute of Technology",
-    "dates": "2023.09 - Present",
-    "role_html": "Rank 5/99, B.E at <a href=\"https://ste.xidian.edu.cn/\"><em>School of Telecommunication Engineering</em></a>",
-    "details": "Research interests include large models, multimodal learning, and surviving deadlines."
+    "role_html": "Research Intern advised by <a href=\"https://zhuanghp.github.io/\" target=\"_blank\" rel=\"noopener\"><em>Huiping Zhuang</em></a>, in collaboration with <a href=\"https://oplisty.github.io/\" target=\"_blank\" rel=\"noopener\"><em>Zepeng Lin</em></a> and <a href=\"https://yifanliu-ai.github.io/\" target=\"_blank\" rel=\"noopener\"><em>Yifan Liu</em></a>",
+    "details": "Research on Embodied AI and robotic learning."
   }
 ]
