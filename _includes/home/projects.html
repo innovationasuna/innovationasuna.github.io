@@ -25,3 +25,30 @@
   </div>
 </div>
 {% endfor %}
+<script>
+(function () {
+  document.querySelectorAll('.pub-media-rotator.has-video-poster').forEach(function (wrapper) {
+    if (wrapper.dataset.videoInit === '1') return;
+    wrapper.dataset.videoInit = '1';
+    var video = wrapper.querySelector('video');
+    var badge = wrapper.querySelector('.video-play-badge');
+    if (!video) return;
+
+    function startPlayback() {
+      if (wrapper.classList.contains('is-playing')) return;
+      wrapper.classList.add('is-playing');
+      video.controls = true;
+      var p = video.play();
+      if (p && typeof p.catch === 'function') p.catch(function () {});
+    }
+
+    wrapper.addEventListener('click', startPlayback);
+    if (badge) {
+      badge.addEventListener('click', function (e) {
+        e.stopPropagation();
+        startPlayback();
+      });
+    }
+  });
+})();
+</script>

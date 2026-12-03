@@ -3,10 +3,10 @@ layout: single
 permalink: /
 author_profile: true
 stylesheets:
-  - /assets/css/home.css
+  - /assets/css/home.css?v=3
 scripts:
   - /assets/js/show_publications.js
-  - /assets/js/pub_media_rotator.js
+  - /assets/js/pub_media_rotator.js?v=3
 redirect_from:
   - /about/
   - /about.html
