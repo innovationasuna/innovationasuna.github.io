@@ -111,4 +111,26 @@ document.addEventListener('DOMContentLoaded', () => {
     show(idx);
     scheduleNext();
   });
+
+  document.querySelectorAll('.pub-media-rotator.has-video-poster').forEach((wrapper) => {
+    const video = wrapper.querySelector('video');
+    const badge = wrapper.querySelector('.video-play-badge');
+    if (!video) return;
+
+    const startPlayback = () => {
+      if (wrapper.classList.contains('is-playing')) return;
+      wrapper.classList.add('is-playing');
+      video.controls = true;
+      const p = video.play();
+      if (p && typeof p.catch === 'function') p.catch(() => {});
+    };
+
+    wrapper.addEventListener('click', startPlayback);
+    if (badge) {
+      badge.addEventListener('click', (e) => {
+        e.stopPropagation();
+        startPlayback();
+      });
+    }
+  });
 });

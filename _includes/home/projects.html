@@ -3,11 +3,15 @@
 {% for project in site.data.home.projects %}
 <div class="project-card">
   <div class="media-card-content">
-    <div class="pub-media-rotator" data-interval="4000">
+    <div class="pub-media-rotator{% if project.video and project.video != "" %} has-video-poster{% endif %}" data-interval="4000">
       {% if project.video and project.video != "" %}
-      <video{% if project.poster and project.poster != "" %} poster="{{ project.poster | relative_url }}"{% endif %} controls playsinline preload="metadata" aria-label="{{ project.title | escape }} demo video">
+      <video{% if project.poster and project.poster != "" %} poster="{{ project.poster | relative_url }}"{% endif %} playsinline preload="metadata" aria-label="{{ project.title | escape }} demo video">
         <source src="{{ project.video | relative_url }}" type="video/mp4">
       </video>
+      <button type="button" class="video-play-badge" aria-label="Play {{ project.title | escape }} demo video">
+        <span class="video-play-icon" aria-hidden="true">&#9654;</span>
+        <span>Play Demo</span>
+      </button>
       {% else %}
       <img src="{{ project.image | relative_url }}" alt="{{ project.title | escape }}" loading="lazy">
       {% endif %}
