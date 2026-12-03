@@ -1,5 +1,22 @@
 [
   {
+    "title": "SLA-Trimix · RoboSynChallenge @ NeurIPS 2026",
+    "authors_html": "Zepeng Lin, Yifan Liu, Wei Shan, <strong>Yinuo Ge</strong>, Muyang Li.",
+    "image": "/images/projects/robosynchallenge.png",
+    "summary": "🥉 <strong>3rd Place Worldwide (Final Round).</strong> Built domain-randomized simulation data generation pipelines across ten bimanual manipulation tasks, performed supervised fine-tuning and rollout evaluation on &pi;<sub>0.5</sub>, and augmented training with DAgger failure-recovery trajectories.",
+    "links": [
+      {
+        "label": "Challenge Website",
+        "url": "https://robosyn-bench.net/"
+      },
+      {
+        "label": "GitHub",
+        "url": "",
+        "note": "Coming Soon"
+      }
+    ]
+  },
+  {
     "title": "RoomCanvas",
     "authors_html": "<strong>Yinuo Ge</strong>, Yankang Liu, Hongyi Wu, Haotian Wu, Tianhao Cai.",
     "image": "/images/projects/roomcanvas.png",
