@@ -5,7 +5,9 @@
   <div class="media-card-content">
     <div class="pub-media-rotator" data-interval="4000">
       {% if project.video and project.video != "" %}
-      <video src="{{ project.video }}"{% if project.poster and project.poster != "" %} poster="{{ project.poster | relative_url }}"{% endif %} controls playsinline preload="metadata" aria-label="{{ project.title | escape }} demo video"></video>
+      <video{% if project.poster and project.poster != "" %} poster="{{ project.poster | relative_url }}"{% endif %} controls playsinline preload="metadata" aria-label="{{ project.title | escape }} demo video">
+        <source src="{{ project.video | relative_url }}" type="video/mp4">
+      </video>
       {% else %}
       <img src="{{ project.image | relative_url }}" alt="{{ project.title | escape }}" loading="lazy">
       {% endif %}

@@ -2,8 +2,8 @@
   {
     "title": "SLA-TriMix · RoboSynChallenge @ NeurIPS 2026",
     "authors_html": "<strong>Yinuo Ge</strong>, Yifan Liu<sup>*</sup>, Wei Shan<sup>*</sup>, Zepeng Lin<sup>*,&dagger;</sup>, Muyang Li<sup>*</sup>, Cen Chen<sup>&#x2709;&#xFE0E;</sup>, Huiping Zhuang<sup>&#x2709;&#xFE0E;</sup>.",
-    "video": "https://github.com/oplisty/oplisty.github.io/releases/download/robosynchallenge-demo/robosynchallenge-demo.mp4",
-    "poster": "/images/projects/robosynchallenge-poster.jpg",
+    "video": "/videos/robosynchallenge-demo.mp4",
+    "poster": "/images/projects/robosynchallenge-poster.jpg?v=2",
     "summary": "🥉 <strong>3rd Place Worldwide (Final Round).</strong> A real-guided synthetic data and three-stage policy training pipeline across 10 bimanual manipulation tasks. Guided by 565 curated real demos, we synthesize 9,000 sim-to-real aligned, domain-randomized trajectories, then train an SLA policy via three-stage adaptation (sim multi-task &rarr; real multi-task &rarr; task-specific fine-tuning) with SimpleRTC deployment.",
     "links": [
       {
