@@ -1,10 +1,11 @@
 [
   {
-    "title": "SLA-Trimix · RoboSynChallenge @ NeurIPS 2026",
-    "authors_html": "Zepeng Lin, Yifan Liu, Wei Shan, <strong>Yinuo Ge</strong>, Muyang Li.",
+    "title": "SLA-TriMix · RoboSynChallenge @ NeurIPS 2026",
+    "authors_html": "<strong>Yinuo Ge</strong>, Yifan Liu<sup>*</sup>, Wei Shan<sup>*</sup>, Zepeng Lin<sup>*,&dagger;</sup>, Muyang Li<sup>*</sup>, Cen Chen<sup>&#x2709;&#xFE0E;</sup>, Huiping Zhuang<sup>&#x2709;&#xFE0E;</sup>.",
+    "author_note": "<sup>*</sup>Equal Contribution &nbsp;&middot;&nbsp; <sup>&dagger;</sup>Project Lead &nbsp;&middot;&nbsp; <sup>&#x2709;&#xFE0E;</sup>Corresponding Author",
     "video": "https://github.com/oplisty/oplisty.github.io/releases/download/robosynchallenge-demo/robosynchallenge-demo.mp4",
     "poster": "/images/projects/robosynchallenge-poster.jpg",
-    "summary": "🥉 <strong>3rd Place Worldwide (Final Round).</strong> Built domain-randomized simulation data generation pipelines across ten bimanual manipulation tasks, performed supervised fine-tuning and rollout evaluation on &pi;<sub>0.5</sub>, and augmented training with DAgger failure-recovery trajectories.",
+    "summary": "🥉 <strong>3rd Place Worldwide (Final Round).</strong> A real-guided synthetic data and three-stage policy training pipeline across 10 bimanual manipulation tasks. Guided by 565 curated real-robot demos, we align sim-to-real control, cameras, assets, and expert behaviors with coverage-balanced domain randomization to synthesize 9,000 trajectories, then train an SLA (&pi;<sub>0.5</sub> + OmniVGGT spatial distillation) policy via three-stage adaptation (sim multi-task &rarr; real multi-task &rarr; task-specific fine-tuning) with SimpleRTC deployment.",
     "links": [
       {
         "label": "Challenge Website",
