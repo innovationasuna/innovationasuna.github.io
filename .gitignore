@@ -1,0 +1,11 @@
+# Generated site and local development files
+_site/
+.jekyll-cache/
+.sass-cache/
+.bundle/
+local/
+node_modules/
+Gemfile.lock
+package-lock.json
+__pycache__/
+*.py[cod]
