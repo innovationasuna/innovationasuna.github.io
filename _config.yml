@@ -4,9 +4,9 @@ title                    : "Yinuo Ge's Homepage"
 title_separator          : "-"
 name                     : "Yinuo Ge"
 description              : &description "Academic homepage of Yinuo Ge."
-url                      : ""
+url                      : "https://innovationasuna.github.io"
 baseurl                  : ""
-repository               : ""
+repository               : "innovationasuna/innovationasuna.github.io"
 
 author:
   avatar           : "profile/kirito.jpg"
@@ -94,9 +94,10 @@ facebook:
   publisher              :
 og_image                 :
 social:
-  type                   :
-  name                   :
-  links                  : []
+  type                   : "Person"
+  name                   : "Yinuo Ge"
+  links                  :
+    - "https://github.com/innovationasuna"
 
 analytics:
   provider               : false
