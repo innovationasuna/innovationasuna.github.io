@@ -1,1 +1,21 @@
-[]
+[
+  {
+    "title": "SLA-TriMix: Real-Guided Synthetic Data Generation and Three-Stage Training for Bimanual Manipulation",
+    "venue": "RoboSynChallenge @ NeurIPS 2026",
+    "date": "2026.12",
+    "location": "ICC Sydney, Australia",
+    "image": "/images/talks/neurips2026-robosynchallenge-talk.jpg",
+    "image_alt": "Yinuo Ge presenting SLA-TriMix at the NeurIPS 2026 RoboSynChallenge session at ICC Sydney",
+    "summary": "Presented our 3rd-place (Second Prize) solution at the NeurIPS 2026 RoboSynChallenge competition session, covering real-guided synthetic data generation (Align–Expand–Randomize), SLA 3D visual alignment, and TriMix three-stage sim-to-real policy training.",
+    "links": [
+      {
+        "label": "NeurIPS 2026",
+        "url": "https://neurips.cc/virtual/2026/181226"
+      },
+      {
+        "label": "Challenge Website",
+        "url": "https://robosyn-bench.net/"
+      }
+    ]
+  }
+]

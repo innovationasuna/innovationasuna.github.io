@@ -3,7 +3,7 @@ layout: single
 permalink: /
 author_profile: true
 stylesheets:
-  - /assets/css/home.css?v=3
+  - /assets/css/home.css?v=4
 scripts:
   - /assets/js/show_publications.js
   - /assets/js/pub_media_rotator.js?v=3
@@ -18,4 +18,4 @@ redirect_from:
 {% include home/projects.html %}
 {% include home/list.html id="awards" title="Awards" items=site.data.home.awards %}
 {% include home/list.html id="services" title="Services" items=site.data.home.services %}
-{% include home/list.html id="talks" title="Talks" items=site.data.home.talks %}
+{% include home/talks.html %}

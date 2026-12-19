@@ -1,6 +1,10 @@
 [
   {
     "date": "2026.12",
+    "text": "🎤 Gave a talk on <strong>SLA-TriMix</strong> at the <a href=\"https://robosyn-bench.net/\" target=\"_blank\" rel=\"noopener\">RoboSynChallenge</a> session at <strong>NeurIPS 2026</strong> (Sydney), with <a href=\"https://github.com/innovationasuna/SLA-TriMix\" target=\"_blank\" rel=\"noopener\">code</a> open-sourced."
+  },
+  {
+    "date": "2026.12",
     "text": "🎉 Our team placed 🥉 <strong>3rd</strong> in the finals of <a href=\"https://robosyn-bench.net/\" target=\"_blank\" rel=\"noopener\">RoboSynChallenge @ NeurIPS 2026</a>."
   },
   {

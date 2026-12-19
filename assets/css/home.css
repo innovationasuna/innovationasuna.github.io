@@ -303,6 +303,83 @@
   box-shadow: 0 8px 16px rgba(0,0,0,0.1);
 }
 
+/* Talk cards: preserve natural photo aspect ratio without cropping slides or podium */
+.talk-card {
+  display: flex;
+  align-items: center;
+  padding: 12px;
+  border: 1.5px solid #ddd;
+  border-radius: 8px;
+  background: #fff;
+  box-sizing: border-box;
+  margin-bottom: 20px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  color: #5f6368;
+}
+
+.talk-card:hover {
+  box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+}
+
+.talk-card > .media-card-content {
+  width: 100%;
+}
+
+.talk-media {
+  width: 280px;
+  margin-right: 20px;
+  border-radius: 8px;
+  overflow: hidden;
+  flex: 0 0 auto;
+  background: #f3f4f6;
+}
+
+.talk-media a {
+  display: block;
+}
+
+.talk-media img {
+  width: 100%;
+  height: auto;
+  display: block;
+  transition: transform 0.25s ease;
+}
+
+.talk-media a:hover img {
+  transform: scale(1.02);
+}
+
+.talk-info {
+  min-width: 0;
+  flex: 1 1 auto;
+}
+
+.talk-info > strong {
+  color: #202124;
+  line-height: 1.4;
+}
+
+.talk-meta {
+  margin-top: 4px;
+  font-size: 13px;
+  color: #6b7280;
+}
+
+.talk-venue {
+  color: #ca6f6f;
+  font-weight: 600;
+}
+
+.talk-sep {
+  margin: 0 5px;
+  color: #9ca3af;
+}
+
+.talk-summary {
+  margin: 8px 0 0 !important;
+  line-height: 1.55;
+}
+
 @media (max-width: 720px) {
   .publication-card,
   .project-card {
@@ -469,9 +546,11 @@ a.link-pill-btn:hover {
 }
 @media (max-width: 768px) {
   .publication-card > .media-card-content,
-  .project-card > .media-card-content { flex-direction: column; align-items: stretch; }
+  .project-card > .media-card-content,
+  .talk-card > .media-card-content { flex-direction: column; align-items: stretch; }
   .publication-card .pub-media-rotator,
   .project-card .pub-media-rotator { align-self: center; margin: 0 0 15px; width: 100%; max-width: 320px; height: auto; flex: none; }
+  .talk-card .talk-media { align-self: center; margin: 0 0 14px; width: 100%; max-width: 360px; flex: none; }
   .publication-card .pub-media-rotator img,
   .project-card .pub-media-rotator img { width: 100%; height: auto; max-height: 180px; }
   .project-card .pub-media-rotator video { width: 100%; height: auto; aspect-ratio: 16 / 9; }

@@ -1,0 +1,34 @@
+{% if site.data.home.talks and site.data.home.talks.size > 0 %}
+<h2 id="talks">Talks</h2>
+{% for talk in site.data.home.talks %}
+{% if talk.title %}
+<div class="talk-card">
+  <div class="media-card-content">
+    {% if talk.image and talk.image != "" %}
+    <div class="talk-media">
+      <a href="{{ talk.image | relative_url }}" target="_blank" rel="noopener" title="Open full-size photo">
+        <img src="{{ talk.image | relative_url }}" alt="{{ talk.image_alt | default: talk.title | escape }}" loading="lazy">
+      </a>
+    </div>
+    {% endif %}
+    <div class="talk-info">
+      <strong>{{ talk.title }}</strong><br>
+      <div class="talk-meta">
+        {% if talk.venue %}<span class="talk-venue">{{ talk.venue }}</span>{% endif %}
+        {% if talk.date %}<span class="talk-sep">&middot;</span><span>{{ talk.date }}</span>{% endif %}
+        {% if talk.location %}<span class="talk-sep">&middot;</span><span>{{ talk.location }}</span>{% endif %}
+      </div>
+      {% if talk.summary %}<p class="talk-summary">{{ talk.summary }}</p>{% endif %}
+      {% if talk.links and talk.links.size > 0 %}
+      <div class="project-links">{% include home/links.html links=talk.links %}</div>
+      {% endif %}
+    </div>
+  </div>
+</div>
+{% else %}
+<ul>
+  <li>{{ talk | markdownify | remove: '<p>' | remove: '</p>' }}</li>
+</ul>
+{% endif %}
+{% endfor %}
+{% endif %}
